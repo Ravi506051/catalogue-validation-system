@@ -146,3 +146,4 @@ Keep this validator as a staging step. Load proposed rows into a staging table, 
 - The sample conflict rules are implemented, but a production importer, approval UI, OCR pipeline, and database connection are intentionally out of scope.
 - Larger deployments could add configurable SKU formats, source-file provenance, an explicit review queue, and additional tests for malformed CSV inputs.
 
+
