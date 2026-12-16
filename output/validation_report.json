@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0",
+  "summary": {
+    "catalogue_records": 4,
+    "total_supplier_records": 6,
+    "unique_supplier_records": 5,
+    "valid_supplier_records": 2,
+    "duplicate_supplier_records": 1,
+    "unique_supplier_records_requiring_review": 3,
+    "image_files": 4,
+    "matched_images": 3,
+    "unknown_images": 1,
+    "catalogue_only_skus": [
+      "P004"
+    ],
+    "accepted_supplier_skus": [
+      "P001",
+      "P002"
+    ]
+  },
+  "records": [
+    {
+      "record_type": "SUPPLIER",
+      "row_id": "SUPPLIER-001",
+      "original_sku": " p001 ",
+      "normalized_sku": "P001",
+      "description": "A4 ruled exercise book 72 pages",
+      "supplier_price": "12.50",
+      "catalogue_match": "P001",
+      "matched_image": "P001_front.jpg",
+      "image_filename": "",
+      "validation_status": "VALID",
+      "exception_reason": [],
+      "manual_review_required": false,
+      "duplicate_of": "",
+      "candidate_skus": [],
+      "accepted_for_import": true
+    },
+    {
+      "record_type": "SUPPLIER",
+      "row_id": "SUPPLIER-002",
+      "original_sku": "P002",
+      "normalized_sku": "P002",
+      "description": "Blue ballpoint pen",
+      "supplier_price": "4.20",
+      "catalogue_match": "P002",
+      "matched_image": "p002.png",
+      "image_filename": "",
+      "validation_status": "VALID",
+      "exception_reason": [],
+      "manual_review_required": false,
+      "duplicate_of": "",
+      "candidate_skus": [],
+      "accepted_for_import": true
+    },
+    {
+      "record_type": "SUPPLIER",
+      "row_id": "SUPPLIER-003",
+      "original_sku": "P002",
+      "normalized_sku": "P002",
+      "description": "Blue ballpoint pen",
+      "supplier_price": "4.20",
+      "catalogue_match": "P002",
+      "matched_image": "p002.png",
+      "image_filename": "",
+      "validation_status": "DUPLICATE",
+      "exception_reason": [
+        "Identical normalized supplier record duplicates row 3; excluded from unique processing."
+      ],
+      "manual_review_required": false,
+      "duplicate_of": "SUPPLIER-002",
+      "candidate_skus": [],
+      "accepted_for_import": false
+    },
+    {
+      "record_type": "SUPPLIER",
+      "row_id": "SUPPLIER-004",
+      "original_sku": "P003",
+      "normalized_sku": "P003",
+      "description": "HB pencil",
+      "supplier_price": "-1.00",
+      "catalogue_match": "P003",
+      "matched_image": "P003.jpg",
+      "image_filename": "",
+      "validation_status": "INVALID_PRICE",
+      "exception_reason": [
+        "NEGATIVE_PRICE",
+        "Price is invalid: negative price."
+      ],
+      "manual_review_required": true,
+      "duplicate_of": "",
+      "candidate_skus": [],
+      "accepted_for_import": false
+    },
+    {
+      "record_type": "SUPPLIER",
+      "row_id": "SUPPLIER-005",
+      "original_sku": "P999",
+      "normalized_sku": "P999",
+      "description": "Pencil sharpener",
+      "supplier_price": "8.50",
+      "catalogue_match": "",
+      "matched_image": "",
+      "image_filename": "",
+      "validation_status": "UNKNOWN_SKU",
+      "exception_reason": [
+        "UNKNOWN_SKU",
+        "Normalized SKU P999 is not present in the catalogue."
+      ],
+      "manual_review_required": true,
+      "duplicate_of": "",
+      "candidate_skus": [],
+      "accepted_for_import": false
+    },
+    {
+      "record_type": "SUPPLIER",
+      "row_id": "SUPPLIER-006",
+      "original_sku": "",
+      "normalized_sku": "",
+      "description": "A4 exercise book 72 pages",
+      "supplier_price": "10.00",
+      "catalogue_match": "",
+      "matched_image": "",
+      "image_filename": "",
+      "validation_status": "AMBIGUOUS_SKU",
+      "exception_reason": [
+        "AMBIGUOUS_SKU",
+        "Blank SKU description suggests multiple catalogue items; no SKU was assigned."
+      ],
+      "manual_review_required": true,
+      "duplicate_of": "",
+      "candidate_skus": [
+        "P001",
+        "P004"
+      ],
+      "accepted_for_import": false
+    },
+    {
+      "record_type": "IMAGE",
+      "row_id": "IMAGE-001",
+      "original_sku": "P001",
+      "normalized_sku": "P001",
+      "description": "",
+      "supplier_price": "",
+      "catalogue_match": "P001",
+      "matched_image": "P001_front.jpg",
+      "image_filename": "P001_front.jpg",
+      "validation_status": "MATCHED_IMAGE",
+      "exception_reason": [],
+      "manual_review_required": false,
+      "duplicate_of": "",
+      "candidate_skus": [],
+      "accepted_for_import": false
+    },
+    {
+      "record_type": "IMAGE",
+      "row_id": "IMAGE-002",
+      "original_sku": "P002",
+      "normalized_sku": "P002",
+      "description": "",
+      "supplier_price": "",
+      "catalogue_match": "P002",
+      "matched_image": "p002.png",
+      "image_filename": "p002.png",
+      "validation_status": "MATCHED_IMAGE",
+      "exception_reason": [],
+      "manual_review_required": false,
+      "duplicate_of": "",
+      "candidate_skus": [],
+      "accepted_for_import": false
+    },
+    {
+      "record_type": "IMAGE",
+      "row_id": "IMAGE-003",
+      "original_sku": "P003",
+      "normalized_sku": "P003",
+      "description": "",
+      "supplier_price": "",
+      "catalogue_match": "P003",
+      "matched_image": "P003.jpg",
+      "image_filename": "P003.jpg",
+      "validation_status": "MATCHED_IMAGE",
+      "exception_reason": [],
+      "manual_review_required": false,
+      "duplicate_of": "",
+      "candidate_skus": [],
+      "accepted_for_import": false
+    },
+    {
+      "record_type": "IMAGE",
+      "row_id": "IMAGE-004",
+      "original_sku": "P999",
+      "normalized_sku": "P999",
+      "description": "",
+      "supplier_price": "",
+      "catalogue_match": "",
+      "matched_image": "",
+      "image_filename": "P999.jpg",
+      "validation_status": "UNKNOWN_IMAGE",
+      "exception_reason": [
+        "Image filename contains unknown catalogue SKU P999."
+      ],
+      "manual_review_required": true,
+      "duplicate_of": "",
+      "candidate_skus": [],
+      "accepted_for_import": false
+    },
+    {
+      "record_type": "CATALOGUE_GAP",
+      "row_id": "CATALOGUE-P004",
+      "original_sku": "P004",
+      "normalized_sku": "P004",
+      "description": "A4 plain exercise book 72 pages",
+      "supplier_price": "",
+      "catalogue_match": "P004",
+      "matched_image": "",
+      "image_filename": "",
+      "validation_status": "CATALOGUE_ONLY",
+      "exception_reason": [
+        "Catalogue item has no confirmed supplier record or matching image."
+      ],
+      "manual_review_required": false,
+      "duplicate_of": "",
+      "candidate_skus": [],
+      "accepted_for_import": false
+    }
+  ]
+}

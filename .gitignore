@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Private submission notes
+SUBMISSION_NOTES.md
+

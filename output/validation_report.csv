@@ -1,0 +1,12 @@
+﻿record_type,row_id,original_sku,normalized_sku,description,supplier_price,catalogue_match,matched_image,image_filename,validation_status,exception_reason,manual_review_required,duplicate_of,candidate_skus,accepted_for_import
+SUPPLIER,SUPPLIER-001, p001 ,P001,A4 ruled exercise book 72 pages,12.50,P001,P001_front.jpg,,VALID,,False,,,True
+SUPPLIER,SUPPLIER-002,P002,P002,Blue ballpoint pen,4.20,P002,p002.png,,VALID,,False,,,True
+SUPPLIER,SUPPLIER-003,P002,P002,Blue ballpoint pen,4.20,P002,p002.png,,DUPLICATE,Identical normalized supplier record duplicates row 3; excluded from unique processing.,False,SUPPLIER-002,,False
+SUPPLIER,SUPPLIER-004,P003,P003,HB pencil,-1.00,P003,P003.jpg,,INVALID_PRICE,NEGATIVE_PRICE | Price is invalid: negative price.,True,,,False
+SUPPLIER,SUPPLIER-005,P999,P999,Pencil sharpener,8.50,,,,UNKNOWN_SKU,UNKNOWN_SKU | Normalized SKU P999 is not present in the catalogue.,True,,,False
+SUPPLIER,SUPPLIER-006,,,A4 exercise book 72 pages,10.00,,,,AMBIGUOUS_SKU,AMBIGUOUS_SKU | Blank SKU description suggests multiple catalogue items; no SKU was assigned.,True,,P001; P004,False
+IMAGE,IMAGE-001,P001,P001,,,P001,P001_front.jpg,P001_front.jpg,MATCHED_IMAGE,,False,,,False
+IMAGE,IMAGE-002,P002,P002,,,P002,p002.png,p002.png,MATCHED_IMAGE,,False,,,False
+IMAGE,IMAGE-003,P003,P003,,,P003,P003.jpg,P003.jpg,MATCHED_IMAGE,,False,,,False
+IMAGE,IMAGE-004,P999,P999,,,,,P999.jpg,UNKNOWN_IMAGE,Image filename contains unknown catalogue SKU P999.,True,,,False
+CATALOGUE_GAP,CATALOGUE-P004,P004,P004,A4 plain exercise book 72 pages,,P004,,,CATALOGUE_ONLY,Catalogue item has no confirmed supplier record or matching image.,False,,,False
